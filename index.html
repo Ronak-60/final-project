@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>To-Do List App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- HEADER / NAVBAR -->
+  <header>
+    <nav>
+      <div class="logo">✅ To-Do App</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#instructions">How To Use</a></li>
+        <li><a href="#app">App</a></li>
+        <li><a href="#footer">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <h1>Welcome to the To-Do List App 📝</h1>
+    <p>Organize your life, boost productivity, and never miss a task again 🚀</p>
+    <a href="#app" class="btn-primary">Get Started</a>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about">
+    <h2>About This App</h2>
+    <p>
+      The To-Do List App is a colorful, user-friendly and professional tool to manage your daily tasks.  
+      Whether it's your shopping list, study schedule, or office work – this app helps you stay organized and stress-free.
+    </p>
+  </section>
+
+  <!-- INSTRUCTIONS SECTION -->
+  <section id="instructions" class="instructions">
+    <h2>How To Use</h2>
+    <ol>
+      <li>Enter your task in the input box.</li>
+      <li>Click on <b>Add Task</b> to add it to your list.</li>
+      <li>Click the 🗑️ icon to delete a task.</li>
+      <li>Your tasks are auto-saved in browser storage.</li>
+      <li>Set reminders for tasks by entering minutes in the reminder box.</li>
+      <li>Double click a task to mark it as <b>completed</b>.</li>
+      <li>Enjoy a more organized and productive day!</li>
+      <li>For any issues, contact Ronak at email</li>  
+    </ol>
+  </section>
+
+  <!-- APP SECTION -->
+  <section id="app" class="app">
+    <div class="container">
+      <h2>📝 My To-Do List</h2>
+      <p class="tagline">Stay organized, stay productive!</p>
+
+      <div class="input-area">
+  <input type="text" id="taskInput" placeholder="Add a new task...">
+  <input type="number" id="reminderInput" placeholder="Reminder (min)" min="1">
+  <button id="addBtn">Add Task</button>
+</div>
+
+
+      <ul id="taskList"></ul>
+      
+
+      <div class="footer-info">
+        <p>✅ Double click a task to mark as completed</p>
+        <p>✨ Tasks auto-save in your browser</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <p><b>Made with ❤️ by Ronak Upadhyay</b></p>
+    <p>Contact: Ronak.email@example.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
